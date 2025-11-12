@@ -1,0 +1,19 @@
+# Binaries
+internal-transfers
+
+# Go build artifacts
+bin/
+pkg/mod/
+pkg/sumdb/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# dotenv file
+.env
+
+# IDE/editor
+.idea/
+.vscode/
